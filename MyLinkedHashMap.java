@@ -6,17 +6,17 @@ import java.util.List;
 
 public class MyLinkedHashMap {
     public static void main(String[] args) {
-        LinkedHashMap<String, Object> myHashMap = new LinkedHashMap<>();
-        myHashMap.put("Escritores", new ArrayList<String>(List.of("Cortázar", "Bombal", "Borges", "Vargas Llosa", "Paz", "Cristina Rivera")));
-        myHashMap.put("Pintores", new ArrayList<>(List.of("Goya", "Carrington", "Maria Izquierdo", "Saturnino Herrán")));
-        myHashMap.put("Obras de teatro", new ArrayList<>(List.of("Antígona", "Hamlet", "Romeo y Julieta")));
-        System.out.println(myHashMap.get("Escritores"));
-        System.out.println(myHashMap);
-        myHashMap.remove("Obras de teatro");
-        System.out.println(myHashMap);
-        System.out.println(myHashMap.size());
-        System.out.println(myHashMap.keySet());
-        System.out.println(myHashMap.values());
-        System.out.println(myHashMap.entrySet());
+        LinkedHashMap<String, Object> myLinkedHashMap = new LinkedHashMap<>();
+        myLinkedHashMap.put("Escritores", new ArrayList<String>(List.of("Cortázar", "Bombal", "Borges", "Vargas Llosa", "Paz", "Cristina Rivera")));
+        myLinkedHashMap.put("Pintores", new ArrayList<>(List.of("Goya", "Carrington", "Maria Izquierdo", "Saturnino Herrán")));
+        myLinkedHashMap.put("Obras de teatro", new ArrayList<>(List.of("Antígona", "Hamlet", "Romeo y Julieta")));
+        System.out.println(myLinkedHashMap.get("Escritores"));
+        System.out.println(myLinkedHashMap);
+        myLinkedHashMap.remove("Obras de teatro");
+        System.out.println(myLinkedHashMap);
+        System.out.println(myLinkedHashMap.size());
+        System.out.println(myLinkedHashMap.keySet());
+        System.out.println(myLinkedHashMap.values());
+        System.out.println(myLinkedHashMap.entrySet());
     }
 }
